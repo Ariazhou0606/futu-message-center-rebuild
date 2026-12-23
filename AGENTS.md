@@ -9,7 +9,7 @@
 ## 2. 开始工作前
 
 1. 阅读 `README.md`、`PROJECT_BACKGROUND.md`、`PROJECT_GOALS.md`、`FRAMEWORK.md`、`STATUS.md`。
-2. 阅读 `phase_1/README.md`、`phase_1/inventory_template.md` 和 `phase_1/value_assessment.md`。
+2. 阅读 `phase_1/README.md`、`phase_1/execution_plan.md`、`phase_1/inventory_template.md`、`phase_1/value_assessment.md` 和 `phase_1/governance_findings.md`。
 3. 检查仓库现有资料，优先复用已存在的事实与决策。
 4. 对缺失信息明确标记「待业务确认」「待数据验证」，禁止自行补造。
 
